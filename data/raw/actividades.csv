@@ -1,0 +1,9 @@
+actividad,descripcion,inductor,nivel
+MAQ,Operar las máquinas,Horas máquina,Unidad
+CAM,Cambiar formato y limpiar la línea,Cambios de formato,Lote
+PLA,Planear y emitir órdenes de producción,Órdenes de producción,Lote
+CAL,Controlar la calidad,Análisis de laboratorio,Lote
+PRE,Mantener presentaciones y registros,Presentaciones activas,Producto
+PED,Atender pedidos de clientes,Pedidos,Cliente
+DES,Despachar a clientes,Entregas,Cliente
+INS,Sostener la planta,Horas máquina,Instalación

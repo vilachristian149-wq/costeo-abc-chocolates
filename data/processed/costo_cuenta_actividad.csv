@@ -1,0 +1,27 @@
+cuenta,actividad,porcentaje,descripcion,tipo,monto_usd,costo_usd
+6211,PLA,0.45,Sueldos de supervisión y planeamiento,Fábrica,420000,189000.0
+6211,CAM,0.15,Sueldos de supervisión y planeamiento,Fábrica,420000,63000.0
+6211,CAL,0.05,Sueldos de supervisión y planeamiento,Fábrica,420000,21000.0
+6211,PRE,0.1,Sueldos de supervisión y planeamiento,Fábrica,420000,42000.0
+6211,INS,0.25,Sueldos de supervisión y planeamiento,Fábrica,420000,105000.0
+6212,CAL,0.85,Sueldos de control de calidad,Fábrica,260000,221000.0
+6212,PRE,0.15,Sueldos de control de calidad,Fábrica,260000,39000.0
+6213,CAM,0.55,Mano de obra indirecta de planta,Fábrica,380000,209000.00000000003
+6213,MAQ,0.25,Mano de obra indirecta de planta,Fábrica,380000,95000.0
+6213,PLA,0.05,Mano de obra indirecta de planta,Fábrica,380000,19000.0
+6213,INS,0.15,Mano de obra indirecta de planta,Fábrica,380000,57000.0
+6361,MAQ,0.8,Energía eléctrica y gas,Fábrica,340000,272000.0
+6361,CAM,0.1,Energía eléctrica y gas,Fábrica,340000,34000.0
+6361,INS,0.1,Energía eléctrica y gas,Fábrica,340000,34000.0
+6343,MAQ,0.6,Mantenimiento y repuestos,Fábrica,300000,180000.0
+6343,CAM,0.3,Mantenimiento y repuestos,Fábrica,300000,90000.0
+6343,INS,0.1,Mantenimiento y repuestos,Fábrica,300000,30000.0
+6814,MAQ,0.9,Depreciación de maquinaria,Fábrica,420000,378000.0
+6814,INS,0.1,Depreciación de maquinaria,Fábrica,420000,42000.0
+6563,CAM,0.7,Insumos de limpieza y sanitización,Fábrica,90000,62999.99999999999
+6563,CAL,0.1,Insumos de limpieza y sanitización,Fábrica,90000,9000.0
+6563,INS,0.2,Insumos de limpieza y sanitización,Fábrica,90000,18000.0
+6352,INS,1.0,Alquiler y servicios del local,Fábrica,200000,200000.0
+6321,PRE,1.0,"Diseño, artes y registros sanitarios",Fábrica,120000,120000.0
+6214,PED,1.0,Sueldos del área comercial,Venta,300000,300000.0
+6311,DES,1.0,Fletes y despacho local,Venta,330000,330000.0

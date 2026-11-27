@@ -1,0 +1,27 @@
+cuenta,descripcion,tipo,actividad,costo_usd
+6211,Sueldos de supervisión y planeamiento,Fábrica,PLA,189000.0
+6211,Sueldos de supervisión y planeamiento,Fábrica,CAM,63000.0
+6211,Sueldos de supervisión y planeamiento,Fábrica,CAL,21000.0
+6211,Sueldos de supervisión y planeamiento,Fábrica,PRE,42000.0
+6211,Sueldos de supervisión y planeamiento,Fábrica,INS,105000.0
+6212,Sueldos de control de calidad,Fábrica,CAL,221000.0
+6212,Sueldos de control de calidad,Fábrica,PRE,39000.0
+6213,Mano de obra indirecta de planta,Fábrica,CAM,209000.00000000003
+6213,Mano de obra indirecta de planta,Fábrica,MAQ,95000.0
+6213,Mano de obra indirecta de planta,Fábrica,PLA,19000.0
+6213,Mano de obra indirecta de planta,Fábrica,INS,57000.0
+6361,Energía eléctrica y gas,Fábrica,MAQ,272000.0
+6361,Energía eléctrica y gas,Fábrica,CAM,34000.0
+6361,Energía eléctrica y gas,Fábrica,INS,34000.0
+6343,Mantenimiento y repuestos,Fábrica,MAQ,180000.0
+6343,Mantenimiento y repuestos,Fábrica,CAM,90000.0
+6343,Mantenimiento y repuestos,Fábrica,INS,30000.0
+6814,Depreciación de maquinaria,Fábrica,MAQ,378000.0
+6814,Depreciación de maquinaria,Fábrica,INS,42000.0
+6563,Insumos de limpieza y sanitización,Fábrica,CAM,62999.99999999999
+6563,Insumos de limpieza y sanitización,Fábrica,CAL,9000.0
+6563,Insumos de limpieza y sanitización,Fábrica,INS,18000.0
+6352,Alquiler y servicios del local,Fábrica,INS,200000.0
+6321,"Diseño, artes y registros sanitarios",Fábrica,PRE,120000.0
+6214,Sueldos del área comercial,Venta,PED,300000.0
+6311,Fletes y despacho local,Venta,DES,330000.0

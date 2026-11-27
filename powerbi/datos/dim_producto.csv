@@ -1,0 +1,11 @@
+sku,producto,familia,precio_lista_usd_kg,lote_kg,presentaciones,costo_tradicional_usd_kg,costo_abc_usd_kg
+COB70-GR,Cobertura 70 % a granel,Granel,7.8,6000,1,5.622619878035905,5.487751600905784
+COBLE-GR,Cobertura de leche a granel,Granel,7.0,6000,1,5.210815451489386,5.08587762661626
+POLVO-25,"Cacao en polvo, saco de 25 kg",Granel,6.2,8000,1,4.666442018909086,4.609041938786808
+TAB70-80,"Tableta 70 %, 80 g",Tabletas,21.0,1500,2,12.579537725544093,11.232945628066249
+TABLE-80,"Tableta de leche, 80 g",Tabletas,18.5,1500,2,11.885516353424457,10.57653457365194
+TABAG-80,"Tableta con aguaymanto, 80 g",Tabletas,24.0,400,3,15.638716360226384,17.256178619628038
+MBSUP-90,Tableta marca blanca de supermercado,Tabletas,14.5,500,6,11.1775190766641,13.698320817833242
+NIBS-150,"Nibs cubiertos, 150 g",Snacks,26.0,400,2,18.09726028890311,18.93185467390637
+BOMB-12,"Bombones surtidos, caja de 12",Bombones,48.0,120,8,29.891387943957763,47.86750159700809
+NAVID-CJ,Caja navideña surtida,Bombones,40.0,150,4,29.285482362525144,41.63473311647949

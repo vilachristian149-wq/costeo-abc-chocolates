@@ -1,0 +1,9 @@
+actividad,descripcion,inductor,nivel,costo_usd,volumen,tasa_usd
+MAQ,Operar las máquinas,Horas máquina,Unidad,925000.0,38924.05,23.764228028686635
+CAM,Cambiar formato y limpiar la línea,Cambios de formato,Lote,459000.0,829.0,553.6791314837153
+PLA,Planear y emitir órdenes de producción,Órdenes de producción,Lote,208000.0,620.0,335.48387096774195
+CAL,Controlar la calidad,Análisis de laboratorio,Lote,251000.0,1871.0,134.15285943345805
+PRE,Mantener presentaciones y registros,Presentaciones activas,Producto,201000.0,30.0,6700.0
+PED,Atender pedidos de clientes,Pedidos,Cliente,300000.0,1106.0,271.24773960217
+DES,Despachar a clientes,Entregas,Cliente,330000.0,3049.0,108.23220728107576
+INS,Sostener la planta,Horas máquina,Instalación,486000.0,38924.05,12.4858538615586

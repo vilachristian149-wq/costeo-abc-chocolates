@@ -1,0 +1,17 @@
+cliente,descripcion,canal,pedidos_anio,entregas_por_pedido,descuento
+IND-01,Fabricante de helados,Industrial,24,1,0.06
+IND-02,Panificadora industrial,Industrial,36,1,0.05
+IND-03,Fabricante de galletas,Industrial,24,1,0.07
+IND-04,Pastelería industrial,Industrial,48,1,0.03
+EXP-01,Distribuidor en Chile,Exportación,10,1,0.05
+EXP-02,Importador en Estados Unidos,Exportación,8,1,0.05
+SUP-01,Cadena de supermercados A,Supermercados,150,6,0.14
+SUP-02,Cadena de supermercados B,Supermercados,110,3,0.14
+SUP-03,Cadena de tiendas de conveniencia,Supermercados,160,6,0.12
+ESP-01,Cafetería de especialidad,Tiendas especializadas,60,1,0.03
+ESP-02,Tienda gourmet Miraflores,Tiendas especializadas,52,1,0.02
+ESP-03,Tienda de regalos corporativos,Tiendas especializadas,40,1,0.05
+ESP-04,Hotel cinco estrellas,Tiendas especializadas,70,1,0.0
+ESP-05,Tienda de productos orgánicos,Tiendas especializadas,48,1,0.04
+ESP-06,Cadena de cafeterías,Tiendas especializadas,90,3,0.06
+ESP-07,Tienda en línea,Tiendas especializadas,180,1,0.05

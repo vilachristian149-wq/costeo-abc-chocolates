@@ -1,0 +1,12 @@
+cuenta,descripcion,tipo,monto_usd
+6211,Sueldos de supervisión y planeamiento,Fábrica,420000
+6212,Sueldos de control de calidad,Fábrica,260000
+6213,Mano de obra indirecta de planta,Fábrica,380000
+6361,Energía eléctrica y gas,Fábrica,340000
+6343,Mantenimiento y repuestos,Fábrica,300000
+6814,Depreciación de maquinaria,Fábrica,420000
+6563,Insumos de limpieza y sanitización,Fábrica,90000
+6352,Alquiler y servicios del local,Fábrica,200000
+6321,"Diseño, artes y registros sanitarios",Fábrica,120000
+6214,Sueldos del área comercial,Venta,300000
+6311,Fletes y despacho local,Venta,330000
